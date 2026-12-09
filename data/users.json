@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "username": "editor",
+    "role": "editor",
+    "salt": "0ac5c4f6625b0ac501125beeabfab08a",
+    "passwordHash": "d902de7447a350154c0a2eab55ce05d5691e0abb4f794d6bb8574e32bd681dfd"
+  },
+  {
+    "id": 2,
+    "username": "admin",
+    "role": "admin",
+    "salt": "0670d5990b2aef0429494a7477cc9d72",
+    "passwordHash": "17fc257f357da126e2a2b045075b0d9481d56caa75759deef528162443a793ee"
+  }
+]
