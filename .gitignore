@@ -1,0 +1,19 @@
+# File konfigurasi rahasia
+.env
+
+# File data pengguna dan API Key
+users.json
+data/users.json
+api-keys.json
+data/api-keys.json
+
+# Folder dependency
+node_modules/
+
+# File log
+*.log
+npm-debug.log*
+
+# File sistem operasi
+.DS_Store
+Thumbs.db

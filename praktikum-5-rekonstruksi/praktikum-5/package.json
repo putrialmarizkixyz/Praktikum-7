@@ -1,0 +1,8 @@
+{
+  "name": "praktikum-5-sistem-review-film",
+  "version": "1.0.0",
+  "description": "Sistem Review Film dengan REST API dan integrasi TMDB",
+  "main": "server-film.js",
+  "scripts": { "start": "node server-film.js", "client": "node client-film.js" },
+  "engines": { "node": ">=18" }
+}
