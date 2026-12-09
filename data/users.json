@@ -10,7 +10,7 @@
     "id": 2,
     "username": "admin",
     "role": "admin",
-    "salt": "0670d5990b2aef0429494a7477cc9d72",
-    "passwordHash": "17fc257f357da126e2a2b045075b0d9481d56caa75759deef528162443a793ee"
+    "salt": "cea612b7b2d4adf9970b45cc3e0b77c7",
+    "passwordHash": "13ec46ff507c117fa63e51347bbba3db81df0b5e8e4c0be5abe7b66614d95a2c"
   }
 ]
