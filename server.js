@@ -2,8 +2,7 @@ console.log(`
 ========================================
         IDENTITAS KELOMPOK
 ========================================
-Muhammad Ra’id Dzaky       _ F551252004
-Dian Mandala Putra         _ F5512520063
+Muhammad Ra’id Dzaky       _ F5512520042
 Graselia Gaharu Palunsu    _ F5512520073
 Putri Alma Rizki           _ F5512520077
 ========================================
